@@ -1,0 +1,5 @@
+com/jaanu/skill3/service/StudentService.class
+com/jaanu/skill3/repository/StudentRepository.class
+com/jaanu/skill3/entity/Student.class
+com/jaanu/skill3/Skill3Application.class
+com/jaanu/skill3/controller/StudentController.class
